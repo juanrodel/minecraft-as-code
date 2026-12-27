@@ -11,6 +11,7 @@ services:
       TYPE: "PAPER"            # PaperMC offers optimal performance & Prometheus metrics plugins
       MEMORY: "8G"
       VERSION: "26.4.1"
+      MOTD: "§c§l¿Cómo están, muchachos?"
     volumes:
       - mc-data:/data
     restart: unless-stopped
