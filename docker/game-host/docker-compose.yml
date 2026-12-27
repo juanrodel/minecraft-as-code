@@ -10,7 +10,7 @@ services:
       EULA: "TRUE"
       TYPE: "PAPER"            # PaperMC offers optimal performance & Prometheus metrics plugins
       MEMORY: "8G"
-      VERSION: "24.4"
+      VERSION: "24.4.1"
     volumes:
       - mc-data:/data
     restart: unless-stopped
